@@ -7,8 +7,10 @@ category: "Puppy Training"
 tags: ["puppy biting", "bite inhibition", "puppy training", "positive reinforcement"]
 image: "/images/articles/how-to-stop-puppy-biting/cover.jpg"
 imageAlt: "Golden retriever puppy gently taking a treat from hand during bite inhibition training"
-affiliateUrl: "https://658e09-2yg-l1i29t2s8b7qa58.hop.clickbank.net"
+affiliateUrl: "https://www.braintraining4dogs.com/get-btfd/?hopId=134c1bbb-2b8c-4c3e-a037-0717e1670911&hop=augustomux"
 ---
+
+# How to Stop a Puppy from Biting: A Complete Guide for New Owners
 
 Puppy teeth are sharp. Like, *really* sharp. If you've brought home a new puppy, you've probably discovered this the hard way — on your hands, ankles, sleeves, and maybe even your face.
 
@@ -102,7 +104,7 @@ You're teaching bite inhibition now because it's the foundation for *everything 
 If you want a dog who's safe around children, visitors, and vets — this is where it starts.
 
 And if you want a structured, video-guided program that builds on this exact foundation — *positive, science-backed, 15 minutes a day* — the **Brain Training for Dogs** course walks you through bite inhibition, impulse control, obedience, and behavior fixes step by step.  
-👉 [Get Instant Access to the Full Program](https://658e09-2yg-l1i29t2s8b7qa58.hop.clickbank.net)
+👉 [See How The 7 Modules Work](https://www.braintraining4dogs.com/get-btfd/?hopId=134c1bbb-2b8c-4c3e-a037-0717e1670911&hop=augustomux)
 
 *Affiliate disclosure: This link earns a commission at no extra cost to you. We only recommend what we genuinely trust.*
 
@@ -152,7 +154,7 @@ That's not just training. That's partnership.
 
 ---
 
-**Ready for the next step?** The same positive, science-backed approach that teaches bite inhibition also fixes barking, jumping, pulling, recall, and anxiety — in 15 minutes a day.  
-👉 [See How Brain Training for Dogs Works](https://658e09-2yg-l1i29t2s8b7qa58.hop.clickbank.net)
+Ready for the complete 7-level roadmap that takes you from Preschool to Einstein?  
+👉 [Watch The Free Presentation](https://www.braintraining4dogs.com/get-btfd/?hopId=134c1bbb-2b8c-4c3e-a037-0717e1670911&hop=augustomux)
 
-*Affiliate disclosure: This page uses affiliate links. I may earn a commission at no extra cost to you. Honest promotion only.*
+*Affiliate disclosure: This page uses affiliate links. I may earn a commission at no extra cost to you. Honest promotion only. Results vary. Not a substitute for professional veterinary behavioral advice in severe cases.*
