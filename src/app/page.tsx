@@ -34,6 +34,28 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* ===================== VIDEO DEMO ===================== */}
+      <section className="py-12 md:py-16 bg-white border-t border-gray-100">
+        <div className="max-w-4xl mx-auto px-4 md:px-6">
+          <h2 className="text-2xl md:text-3xl font-bold mb-8 text-center text-gray-900">
+            See the Training in Action
+          </h2>
+          <div className="relative w-full aspect-video max-w-3xl mx-auto rounded-xl overflow-hidden shadow-xl bg-gray-100">
+            <iframe
+              src="https://www.youtube.com/embed/gm2lw8wCpkw?rel=0"
+              title="Brain Training for Dogs - Demo"
+              className="absolute inset-0 w-full h-full"
+              frameBorder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowFullScreen
+            ></iframe>
+          </div>
+          <p className="text-sm text-gray-500 text-center mt-4">
+            Watch how simple brain games transform behavior — no force, just fun.
+          </p>
+        </div>
+      </section>
+
       {/* ===================== BENEFÍCIOS RÁPIDOS ===================== */}
       <section className="py-12 md:py-16 bg-gray-50 border-t border-gray-100">
         <div className="max-w-6xl mx-auto px-4 md:px-6">
