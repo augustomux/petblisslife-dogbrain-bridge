@@ -1,0 +1,30 @@
+PROMPT PARA IMAGEM DO SITE DOG BRAIN BRIDGE (Tema #C8E7E9 - Azul Claro):
+
+1. HERO IMAGE (Background principal):
+   "Professional hero image for dog training website, calm and inviting atmosphere, well-groomed Rottweiler sitting attentively on green grass with blue sky background, warm natural lighting, high-quality photography, 1200x600, color palette #C8E7E9 dominant, serene mood, premium dog training course vibe, --ar 16:9 --style raw --q 2"
+
+2. GUARANTEE BADGE:
+   "Professional 60-day money back guarantee badge, circular design with blue and white colors, checkmark icon, text: '60-Day Money Back Guarantee', clean modern style, transparent background, 400x200 pixels, --q 2"
+
+3. SOCIAL PROOF ICONS (3 icons):
+   "Vector icons representing dog training benefits, flat design style, #C8E7E9 color theme, set of 3: 1) Bond/connection icon (two hands with dog paw), 2) Calm/peace icon (sleeping dog silhouette), 3) Easy learning icon (checkmark inside speech bubble), minimalist, suitable for website --q 2"
+
+4. HOW IT WORKS IMAGES (3 step illustrations):
+   "Three sequential illustration panels showing dog training process: Step 1: Person selecting training game, Step 2: Person watching video lesson with dog, Step 3: Happy dog performing trick, consistent style, #C8E7E9 color theme, flat modern illustration, set of 3 --ar 16:9 --q 2"
+
+5. EMAIL FORM BACKGROUND:
+   "Subtle abstract background for email capture form, gradient from #C8E7E9 to white, faint geometric pattern, soft focus, 800x400, calming professional atmosphere --q 2"
+
+6. FOOTER BACKGROUND:
+   "Clean footer background for dog training website, #C8E7E9 color, subtle texture, professional and clean, 1200x400 --q 2"
+
+7. NAVIGATION IMAGE (optional):
+   "Minimalist navigation header background, #C8E7E9 color, subtle line pattern, 1200x100 --q 2"
+
+INSTRUCTIONS:
+- Use Midjourney, DALL-E, or Stable Diffusion
+- All images should be FREE for commercial use
+- Maintain consistent #C8E7E9 (azure cyan) color theme
+- Images should be 2000x1200px max for web optimization
+- Alt text should describe the content for accessibility
+- Priority: real dog training photos over illustrations if possible
