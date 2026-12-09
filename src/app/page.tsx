@@ -1,5 +1,9 @@
 import type { ReactNode } from "react";
 
+// The homepage reads ?gclid= at request time, so it cannot be statically
+// prerendered — make it dynamic instead of failing the Vercel build.
+export const dynamic = "force-dynamic";
+
 const CTA_CLASS =
   "inline-block bg-green-600 text-white font-bold py-5 px-12 rounded-full text-xl md:text-2xl hover:bg-green-700 transition-all duration-200 shadow-xl hover:shadow-2xl focus:ring-4 focus:ring-green-500/30 focus:ring-offset-2 focus:ring-offset-white";
 
