@@ -14,12 +14,14 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Brain Training for Dogs Review - Fix Barking & Obedience in 15 Mins Daily",
-  description: "Discover positive, science-backed dog training that fixes barking, obedience, and behavior issues in just 15 minutes a day. Honest independent review.",
+  description:
+    "An honest review of Brain Training for Dogs: 21 brain games in 7 levels, 15-minute daily sessions, and a 60-day guarantee. See what's inside before you buy.",
   keywords: ["dog training", "brain training for dogs", "dog obedience", "stop dog barking", "positive reinforcement training"],
   authors: [{ name: "Pet Bliss Life" }],
   openGraph: {
     title: "Brain Training for Dogs Review - Fix Barking & Obedience in 15 Mins Daily",
-    description: "Positive, science-backed dog training for real behavioral fixes. See results in 2-3 weeks—no force needed.",
+    description:
+      "An honest review of Brain Training for Dogs: 21 brain games in 7 levels, 15-minute daily sessions, and a 60-day guarantee.",
     type: "website",
     locale: "en_US",
     siteName: "Pet Bliss Life",
@@ -27,7 +29,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Brain Training for Dogs Review - Fix Barking & Obedience",
-    description: "Positive, science-backed dog training that works in 15 mins/day.",
+    description:
+      "An honest review of Brain Training for Dogs: 21 brain games, 15-minute daily sessions, 60-day guarantee.",
   },
   robots: {
     index: true,
