@@ -1,8 +1,5 @@
 import type { ReactNode } from "react";
-
-// The homepage reads ?gclid= at request time, so it cannot be statically
-// prerendered — make it dynamic instead of failing the Vercel build.
-export const dynamic = "force-dynamic";
+import { Suspense } from "react";
 
 const CTA_CLASS =
   "inline-block bg-green-600 text-white font-bold py-5 px-12 rounded-full text-xl md:text-2xl hover:bg-green-700 transition-all duration-200 shadow-xl hover:shadow-2xl focus:ring-4 focus:ring-green-500/30 focus:ring-offset-2 focus:ring-offset-white";
@@ -29,24 +26,51 @@ function Disclosure({ className = "" }: { className?: string }) {
   );
 }
 
-export default async function HomePage({
+// HopLink destination — DO NOT change the affiliate URL or ID.
+const AFFILIATE_URL =
+  process.env.AFFILIATE_URL ||
+  "https://www.braintraining4dogs.com/get-btfd/?hop=augustomux&hopId=7a68d5d4-6e4f-462b-8b2b-cc2fffbdd942";
+
+// Reads ?gclid= inside a <Suspense> boundary, which is the cacheComponents-
+// compatible way to use searchParams: the static page prerenders and the
+// CTA href streams in with the click ID attached when present.
+async function DynamicCta({
   searchParams,
+  children,
 }: {
   searchParams?: Promise<{ gclid?: string | string[] }>;
+  children: ReactNode;
 }) {
   const params = (await searchParams) ?? {};
   const gclidRaw = params.gclid;
   const gclid = Array.isArray(gclidRaw) ? gclidRaw[0] : gclidRaw;
-
-  // HopLink destination — DO NOT change the affiliate URL or ID.
-  const affiliateUrl =
-    process.env.AFFILIATE_URL ||
-    "https://www.braintraining4dogs.com/get-btfd/?hop=augustomux&hopId=7a68d5d4-6e4f-462b-8b2b-cc2fffbdd942";
-  // Pass Google Ads click ID through to the HopLink when present so
-  // ClickBank / Google Ads attribution can connect the click to the sale.
   const ctaUrl = gclid
-    ? `${affiliateUrl}${affiliateUrl.includes("?") ? "&" : "?"}gclid=${encodeURIComponent(gclid)}`
-    : affiliateUrl;
+    ? `${AFFILIATE_URL}${AFFILIATE_URL.includes("?") ? "&" : "?"}gclid=${encodeURIComponent(gclid)}`
+    : AFFILIATE_URL;
+  return <CtaButton href={ctaUrl}>{children}</CtaButton>;
+}
+
+function CtaWithGclid({
+  searchParams,
+  children,
+}: {
+  searchParams?: Promise<{ gclid?: string | string[] }>;
+  children: ReactNode;
+}) {
+  return (
+    <Suspense
+      fallback={<CtaButton href={AFFILIATE_URL}>{children}</CtaButton>}
+    >
+      <DynamicCta searchParams={searchParams}>{children}</DynamicCta>
+    </Suspense>
+  );
+}
+
+export default function HomePage({
+  searchParams,
+}: {
+  searchParams?: Promise<{ gclid?: string | string[] }>;
+}) {
 
   return (
     <main className="min-h-screen bg-white text-gray-900 flex flex-col">
@@ -71,9 +95,9 @@ export default async function HomePage({
           </p>
 
           <div className="mb-4">
-            <CtaButton href={ctaUrl}>
+            <CtaWithGclid searchParams={searchParams}>
               See the full course — $67 one-time
-            </CtaButton>
+            </CtaWithGclid>
           </div>
           <Disclosure className="mb-8" />
           <p className="text-sm text-gray-500 max-w-3xl mx-auto">
@@ -329,9 +353,9 @@ export default async function HomePage({
             request a refund through ClickBank within 60 days of purchase.
           </p>
           <div className="mb-4">
-            <CtaButton href={ctaUrl}>
+            <CtaWithGclid searchParams={searchParams}>
               See the full course — $67 one-time
-            </CtaButton>
+            </CtaWithGclid>
           </div>
           <Disclosure className="mb-4" />
           <p className="text-sm text-gray-500">
@@ -437,9 +461,9 @@ export default async function HomePage({
             way to start.
           </p>
           <div className="mb-4">
-            <CtaButton href={ctaUrl}>
+            <CtaWithGclid searchParams={searchParams}>
               See the full course — $67 one-time
-            </CtaButton>
+            </CtaWithGclid>
           </div>
           <Disclosure />
         </div>
